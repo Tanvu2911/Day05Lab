@@ -1,0 +1,16 @@
+﻿@model List<Employee>
+
+@foreach (var item in Model)
+{
+    <div>
+       <h1>@item.id</h1>
+       <p>@item.fullname</p>
+        <p>@item.gender</p>
+        <p>@item.phone</p>
+        <p>@item.email</p>
+        <p>@item.salary</p>
+        <p>@item.status</p>
+    </div>
+}
+
+
